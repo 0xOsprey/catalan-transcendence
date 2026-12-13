@@ -1,5 +1,9 @@
 # Algebraic Independence of π, log 2, and Catalan's Constant (Lean 4)
 
+> [!NOTE]
+> **Archived (v1 Milestone) — Superseded by [`0xOsprey/catalan-gieseking-independence`](https://github.com/0xOsprey/catalan-gieseking-independence).**
+> All five Lean 4 modules in `lean/Catalan/` (`5,186` lines) are included verbatim in [`0xOsprey/catalan-gieseking-independence`](https://github.com/0xOsprey/catalan-gieseking-independence), which extends this result to joint algebraic independence of $`\pi`$, $`\log 2`$, Catalan's constant $`G`$, Gieseking's constant $`\mathrm{Cl}_2(\pi/3)`$ (the figure-eight knot complement volume), and **all** weight $`\ge 3`$ Hoffman–Lyndon multiple zeta values and odd zeta values $`\zeta(3), \zeta(5), \zeta(7), \dots`$ over $`\overline{\mathbb{Q}}`$.
+
 A machine-verified Lean 4 proof that **π, log 2, and Catalan's constant** $`G`$ **are algebraically independent over** $`\overline{\mathbb{Q}}`$ — and in particular that **Catalan's constant is transcendental over** $`\mathbb{Q}`$.
 
 Built on top of OpenAI's December 12, 2026 [`openai/math`](https://github.com/openai/math) library (commit [`0a7d702`](https://github.com/openai/math/tree/0a7d702)).
